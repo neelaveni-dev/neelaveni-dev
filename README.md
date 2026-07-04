@@ -1,5 +1,30 @@
-## Hi there 👋
+# Hi 👋 I'm Neelaveni
 
+🎓 BCA Graduate
+
+💻 Entry-Level MERN Stack Developer
+
+## Skills
+
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+
+## Projects
+
+🛒 MERN E-Commerce Web Application
+
+🔐 MERN Authentication System
+
+## Currently
+
+🌱 Learning Data Structures & Algorithms
+
+📫 Open to Work
 <!--
 **neelaveni-dev/neelaveni-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
