@@ -2,7 +2,7 @@
 
 🎓 BCA Graduate
 
-💻 Entry-Level MERN Stack Developer
+💻 Entry-Level Full Stack Developer(MERN)
 
 ## Skills
 
